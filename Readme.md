@@ -1,0 +1,1 @@
+Ich hab ehrlich gesagt keine Ahnung ob das richtig so ist. 
